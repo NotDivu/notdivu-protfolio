@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070711">
+<meta name="description" content="NOTDIVU — Developer portfolio. Python, Discord bots, Java, Minecraft plugins and web development.">
+<title>NOTDIVU // Developer Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap');
+:root{--bg:#070711;--panel:#10101d;--cyan:#00f5ff;--pink:#ff2bd6;--text:#edfaff;--muted:#91a0b5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Rajdhani,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(rgba(0,245,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(0,245,255,.035) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 85%);z-index:-1}
+body:after{content:"";position:fixed;width:420px;height:420px;border-radius:50%;background:var(--pink);filter:blur(180px);opacity:.12;right:-180px;top:15%;z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #25263b}
+.logo,.eyebrow,.tag,.btn,.section-kicker{font-family:Orbitron,monospace;letter-spacing:2px}.logo{font-size:19px;font-weight:800;color:var(--cyan);text-shadow:0 0 14px #00f5ff77}
+nav .links{display:flex;gap:25px;color:var(--muted);font-size:17px}nav .links a:hover{color:var(--cyan)}
+.hero{min-height:620px;display:grid;align-content:center;padding:70px 0;position:relative}
+.eyebrow{font-size:12px;color:var(--pink);margin-bottom:22px}.hero h1{font:800 clamp(48px,10vw,100px)/.95 Orbitron,monospace;margin:0;letter-spacing:-5px}
+.hero h1 span{color:var(--cyan);text-shadow:0 0 24px #00f5ff66}.hero h2{font:600 clamp(20px,3vw,29px) Rajdhani,sans-serif;color:#c7d5e7;margin:25px 0 12px}
+.hero p{max-width:620px;color:var(--muted);font-size:20px;line-height:1.5;margin:0 0 30px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 20px;border:1px solid var(--cyan);color:var(--cyan);font-size:12px;transition:.2s}.btn.primary{background:var(--cyan);color:#061014;box-shadow:0 0 22px #00f5ff33}.btn:hover{transform:translateY(-3px);box-shadow:0 0 24px #00f5ff55}
+section{padding:76px 0}.section-kicker{color:var(--pink);font-size:11px}.section-title{font:700 clamp(28px,5vw,42px) Orbitron,monospace;margin:12px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.panel{background:linear-gradient(145deg,#121222,#0b0b15);border:1px solid #292a43;padding:23px;position:relative;overflow:hidden}.panel:before{content:"";position:absolute;top:0;left:0;width:50px;height:2px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.panel h3{font:600 18px Orbitron,monospace;margin:8px 0 12px}.panel p{color:var(--muted);font-size:17px;line-height:1.45;margin:0}.num{font:12px Orbitron;color:var(--pink)}
+.skills{display:flex;flex-wrap:wrap;gap:12px}.tag{border:1px solid #343650;background:#11111e;padding:12px 16px;color:#d9faff;font-size:11px}.tag:hover{border-color:var(--cyan);color:var(--cyan)}
+.project-status{display:inline-block;color:var(--pink);font:10px Orbitron;letter-spacing:1px;margin-bottom:12px}
+.contact{display:flex;gap:14px;flex-wrap:wrap}.contact .panel{flex:1;min-width:230px}.contact strong{display:block;color:var(--cyan);font:12px Orbitron;margin-bottom:8px}.contact a{color:#fff;font-size:18px}.contact a:hover{color:var(--pink)}
+footer{border-top:1px solid #25263b;padding:25px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){nav .links{gap:12px;font-size:14px}.grid{grid-template-columns:1fr}.hero{min-height:560px}.hero h1{letter-spacing:-3px}section{padding:58px 0}}
+@media(max-width:420px){nav .links a:nth-child(2){display:none}.logo{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">NOTDIVU<span style="color:#ff2bd6">_</span></a><div class="links"><a href="#about">ABOUT</a><a href="#skills">SKILLS</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a></div></nav>
+<main>
+<header class="hero">
+<div class="eyebrow">// DIGITAL BUILDER • DEVELOPER PORTFOLIO</div>
+<h1>NOT<span>DIVU</span></h1>
+<h2>Building bots. Crafting systems. Creating digital experiences.</h2>
+<p>Developer focused on Python, Discord automation, Minecraft server development and modern web technologies. Always learning, building and improving.</p>
+<div class="actions"><a class="btn primary" href="#projects">EXPLORE PROJECTS ↘</a><a class="btn" href="https://github.com/IZueX" target="_blank" rel="noopener">GITHUB PROFILE ↗</a></div>
+</header>
+<section id="about"><div class="section-kicker">01 / PROFILE</div><h2 class="section-title">ABOUT ME</h2><div class="panel"><p>I’m a developer who enjoys turning ideas into useful digital projects — from Discord bots and Minecraft server systems to websites. I focus on learning by building, solving problems and continuously improving my work.</p></div></section>
+<section id="skills"><div class="section-kicker">02 / TECH STACK</div><h2 class="section-title">SKILLS & TECHNOLOGIES</h2><div class="skills"><span class="tag">PYTHON</span><span class="tag">DISCORD BOTS</span><span class="tag">JAVA</span><span class="tag">MINECRAFT PLUGINS</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JAVASCRIPT</span></div></section>
+<section id="projects"><div class="section-kicker">03 / SELECTED BUILDS</div><h2 class="section-title">PROJECTS</h2><div class="grid">
+<article class="panel"><div class="num">PROJECT_01</div><h3>AETHERX</h3><div class="project-status">IN DEVELOPMENT</div><p>An all-in-one Discord bot concept focused on bringing useful community, moderation and server tools into one place. Built around Python.</p></article>
+<article class="panel"><div class="num">PROJECT_02</div><h3>STORM SMP</h3><div class="project-status">IN DEVELOPMENT</div><p>Minecraft server project exploring plugins, economy, ranks, custom items, events and balanced gameplay for a Java + Bedrock community.</p></article>
+<article class="panel"><div class="num">PROJECT_03</div><h3>WEB EXPERIMENTS</h3><div class="project-status">LEARNING & BUILDING</div><p>Modern web interface experiments using HTML, CSS and JavaScript, with a focus on clean layouts and futuristic visual design.</p></article>
+</div></section>
+<section id="contact"><div class="section-kicker">04 / CONNECT</div><h2 class="section-title">LET'S CONNECT</h2><div class="contact">
+<div class="panel"><strong>GITHUB</strong><a href="https://github.com/IZueX" target="_blank" rel="noopener">github.com/IZueX ↗</a></div>
+<div class="panel"><strong>DISCORD</strong><a href="https://discord.com/app" target="_blank" rel="noopener">itz._shehzadaa</a></div>
+</div></section>
+</main>
+<footer><span>© 2026 NOTDIVU — DEVELOPER PORTFOLIO</span><span>DESIGNED IN THE CYBERSPACE // BUILD • LEARN • REPEAT</span></footer>
+</div>
+</body>
+</html>
